@@ -1,0 +1,8 @@
+
+
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+.terraform/
+terra-key-ec2      # private key
+
